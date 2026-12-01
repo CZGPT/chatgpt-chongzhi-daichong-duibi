@@ -1,6 +1,6 @@
 {
   "title": "ChatGPT充值 / ChatGPT代充平台对比",
-  "updated": "2026-11-14",
+  "updated": "2026-12-01",
   "maintainer": "CZGPT (https://www.czgptai.com/) — 利益相关",
   "official_usd_monthly": {
     "Plus": 20,
@@ -40,23 +40,12 @@
       "plus": "¥165 起",
       "url": "https://xingqiaosub.com/",
       "pro_100": "¥850 起",
-      "pro_200": "未列",
-      "other": "Go ¥99；支付宝 / 银行卡按港币扣款",
+      "pro_200": "¥1299 起",
+      "other": "Go ¥99；Pro $500 ¥3299 起；支付宝 / 银行卡按港币扣款；当前需提供密码或当次验证码（页面说明为暂时）",
       "currency": "CNY",
-      "no_password_stated": true,
+      "no_password_stated": false,
       "invoice_stated": true,
-      "checked": "2026-11-14"
-    },
-    {
-      "name": "明月Plus",
-      "url": "https://aicz123.com/",
-      "plus": "¥165",
-      "pro_100": "¥850",
-      "pro_200": "未列",
-      "currency": "CNY",
-      "no_password_stated": true,
-      "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "GPT 充值中心",
@@ -68,7 +57,7 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "GPT20X",
@@ -80,7 +69,7 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "AONIR",
@@ -88,11 +77,11 @@
       "plus": "¥168",
       "pro_100": "¥730",
       "pro_200": "¥1400",
-      "other": "Pro $500 ¥3500；Go ¥68",
+      "other": "Pro $500 ¥3300；Go ¥68",
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": false,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "PayAI",
@@ -104,19 +93,19 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "PlusGO",
       "url": "https://plusgo.pro/",
       "plus": "¥169",
       "pro_100": "¥819",
-      "pro_200": "¥1519",
-      "other": "Go ¥79",
+      "pro_200": "¥1499",
+      "other": "Go ¥79；Pro $500 ¥3899",
       "currency": "CNY",
       "no_password_stated": true,
-      "invoice_stated": false,
-      "checked": "2026-11-14"
+      "invoice_stated": true,
+      "checked": "2026-12-01"
     },
     {
       "name": "小羊Plus",
@@ -128,7 +117,18 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "明月Plus",
+      "url": "https://aicz123.com/",
+      "plus": "¥170",
+      "pro_100": "¥850",
+      "pro_200": "未列",
+      "currency": "CNY",
+      "no_password_stated": true,
+      "invoice_stated": true,
+      "checked": "2026-12-01"
     },
     {
       "name": "ChongGrok",
@@ -140,7 +140,7 @@
       "currency": "CNY",
       "no_password_stated": false,
       "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "AIchongzhi",
@@ -155,7 +155,7 @@
       "currency": "CNY",
       "no_password_stated": false,
       "invoice_stated": false,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "GPTPlus.CV",
@@ -167,7 +167,7 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "GETGPT Pro",
@@ -183,7 +183,7 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": false,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "PayForChat",
@@ -199,7 +199,7 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": false,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "FastAccess AI",
@@ -211,7 +211,7 @@
       "currency": "CNY",
       "no_password_stated": true,
       "invoice_stated": false,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "GetPlus",
@@ -227,23 +227,23 @@
       "currency": "USD",
       "no_password_stated": true,
       "invoice_stated": true,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     },
     {
       "name": "FamilyPro",
       "plus": "$23.19（≈¥154）",
       "url": "https://familypro.io/",
-      "pro_100": "未列",
-      "pro_200": "未列",
+      "pro_100": "$118",
+      "pro_200": "$215",
       "other": "另有共享产品",
       "currency": "USD",
       "no_password_stated": false,
       "invoice_stated": false,
-      "checked": "2026-11-14"
+      "checked": "2026-12-01"
     }
   ],
   "sources": [
-    "各平台公开页面（2026-11-14 逐家核对）",
+    "各平台公开页面（2026-12-01 逐家核对）",
     "https://www.getplus.ai/chatgpt-daichong-duibi (核验于2026-08-08)",
     "https://familypro.io/cn/blog/chatgpt-top-up-platforms",
     "https://help.openai.com/zh-hans-cn/articles/6950777"
